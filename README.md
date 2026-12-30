@@ -1,29 +1,41 @@
-# Hi, I'm Luqueee 👋
+# Hey, I'm luqueee 👋
 
-I work with **React Router, TypeScript, Go, PostgreSQL, and MongoDB**. I'm currently studying **Java**.
+I'm a backend person first. I like working on services, the contracts between them, and developer tools that sit close to the system.
 
-## Featured projects
+I also enjoy frontend architecture: deciding who owns what, what can import what, and turning those decisions into checks that fail in CI.
 
-### [Mole](https://github.com/Luqueee/mole)
+Mostly **Go and TypeScript**, plus **Rust** and **Python**, with PostgreSQL, MongoDB and Redis behind them.
 
-**My daily driver for remote development.** I use mole every day to bring services from remote machines to my own `localhost`. It forwards ports through a single SSH connection, discovers new services, and keeps running in the background.
+## Things I've built
+
+**[Tinfra](https://github.com/tinfra-dev/tinfra)** · integration tests against real services\
+Declare a database and an API in TypeScript, and Tinfra starts them in order and gives each test its own copy of the data. It can also drop a response halfway to see if your app charges the customer twice. [Docs](https://tinfra.dev)
+
+**[Nestlet](https://github.com/tinfra-dev/nestlet)** · disposable Linux microVMs\
+A Rust runtime with TypeScript, Python and Go SDKs. On Linux it runs inside your process, with no daemon to install. Still experimental. [How it works](https://luqueee.dev/projects/nestlet/)
+
+**[Kivgraph](https://github.com/Luqueee/kivgraph)** · a code graph for coding agents\
+A local MCP server that answers "what breaks if I change this?" across repositories. When it can't prove a reference, it says so. [Website](https://kivgraph.dev)
+
+**[Mole](https://github.com/Luqueee/mole)** · remote ports on localhost\
+I use it every day. It finds the dev servers on a remote machine and forwards them through one SSH connection. [Website](https://mole.luqueee.dev)
 
 ```sh
 mole up --remote dev --auto-discover -d
 ```
 
-### [Kivgraph](https://github.com/Luqueee/kivgraph)
+**[Qwen on A10](https://github.com/Luqueee/qwen38-a10-llamampere)** · a 27B model on one 24 GB GPU\
+My research at NaN-tic on making it faster without breaking a real ERP agent. The experiments that failed are in there too. [Story](https://luqueee.dev/projects/qwen-a10/)
 
-**Explore code through its relationships.** Kivgraph is a local MCP server that builds a semantic graph across repositories. It helps answer questions about references, dependencies, cross-repository consumers, and change impact.
+## Where I work
 
----
+**[KenaBot](https://luqueee.dev/experience/kenabot/)**, a Discord bot in 300k+ servers. I work across its backend services, infrastructure and dashboard. Modules receive events through Redis and act on Discord through a gRPC gateway.
 
-A few unfinished research projects:
+**[NaN-tic](https://www.nan-tic.com/es)**, where I'm an intern building Tryton ERP modules in Python.
 
-- **AI-agent observability — [Tracepress](https://github.com/Luqueee/tracepress):** a local-first Rust runtime for observing agent traffic and studying context use.
-- **AI-driven browser testing — [Jolty](https://github.com/Luqueee/jolty):** an experimental Playwright framework with a local decision model for browser actions.
-- **Streaming systems — [LanPlay](https://github.com/Luqueee/lanplay):** low-latency Windows-to-macOS streaming, tested across real hardware and Wi-Fi.
+## Writing
 
----
+- [How we keep KenaBot's services maintainable with contracts](https://luqueee.dev/blog/keeping-kenabot-services-maintainable-with-contracts/)
+- [How we enforce frontend rules for AI coding agents](https://luqueee.dev/blog/feature-boundaries-in-react/)
 
-You can also find my work on [KenaBot](https://kena.bot) and [Nantic](https://nan-tic.com), or visit [my website](https://luqueee.dev).
+[luqueee.dev](https://luqueee.dev) · [luqueee_@outlook.es](mailto:luqueee_@outlook.es)
